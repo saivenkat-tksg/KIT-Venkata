@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(python -m py_compile server_py/routes/test_execution.py)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}

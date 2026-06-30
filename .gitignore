@@ -1,0 +1,11 @@
+dist
+.DS_Store
+node_modules
+.env
+.venv
+.env.local
+.env.production
+server/public
+*.tar.gz
+uploads/
+vite.config.ts.*

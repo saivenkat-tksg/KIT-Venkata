@@ -1,0 +1,17 @@
+node_modules
+.venv
+dist
+.git
+*.log
+dev.log
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
+uploads/
+attached_assets/
+brain/
+hilton-seed-data/
+migrations/
+.claude/
